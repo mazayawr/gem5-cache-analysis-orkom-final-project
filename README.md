@@ -21,7 +21,7 @@ The 64KB configuration achieves optimal cost-performance balance with 1.43x spee
 
 - `cache_config.py` - gem5 configuration script
 - `run_cache_tests.sh` - Simulation runner script
-- `Cache_Analysis_Report.pdf` - Full IEEE format report
+- `Cache_Analysis_Report_Full.tex` - Full Latex Analysis report
 
 ## Team
 
